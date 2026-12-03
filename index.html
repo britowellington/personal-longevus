@@ -706,7 +706,9 @@
     <img src="logo-wellington.png" alt="Wellington Brito Personal Trainer" class="nav-logo-img">
     <nav class="nav-links" id="nav-links">
       <a href="./" class="nav-link active">Início</a>
-      <a href="longevus.html" class="nav-link">Longevus <span class="nav-link-badge">Programa</span></a>
+      <!-- Oculto (dez/2026): <a href="longevus.html" class="nav-link">Longevus <span class="nav-link-badge">Programa</span></a> -->
+      <a href="leve50.html" class="nav-link">50+ Leve <span class="nav-link-badge">Online</span></a>
+      <a href="forte50.html" class="nav-link">50+ Forte <span class="nav-link-badge">Online</span></a>
       <a href="blog/" class="nav-link">Blog</a>
       <a href="#sobre" class="nav-link">Sobre</a>
       <a href="elo60.html" class="nav-link">Elo 60+ <span class="nav-link-badge">Online</span></a>
@@ -801,7 +803,8 @@
         <p>Treinos 2 ou 3 vezes por semana com acompanhamento em cada sessão. Na academia, no seu condomínio ou em casa.</p>
         <a href="https://wa.me/5511977431011?text=Olá%2C%20Wellington%21%20Vim%20pelo%20site%20e%20tenho%20interesse%20no%20personal%20presencial." target="_blank" class="srv-link">Quero o presencial →</a>
       </div>
-      <div class="srv-card">
+      <!-- Oculto (dez/2026): Longevus Híbrido -->
+      <div class="srv-card" style="display:none;">
         <span class="srv-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M9.5 20v-5.5h5V20"/></svg></span>
         <span class="srv-tag">Programa</span>
         <h3>Longevus Híbrido</h3>
@@ -816,6 +819,20 @@
         <p>Programa individual no app, com suporte direto comigo. Para quem está em outra cidade ou prefere treinar no próprio ritmo.</p>
         <a href="https://wa.me/5511977431011?text=Olá%2C%20Wellington%21%20Vim%20pelo%20site%20e%20tenho%20interesse%20na%20consultoria%20online." target="_blank" class="srv-link">Quero a consultoria →</a>
       </div>
+      <div class="srv-card" onclick="location.href='leve50.html'">
+        <span class="srv-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="M8 8l-4 4 4 4"/><path d="M16 8l4 4-4 4"/></svg></span>
+        <span class="srv-tag">Online · Mulheres 50+</span>
+        <h3>50+ Leve</h3>
+        <p>6 meses de musculação e aeróbico para emagrecer depois dos 50 sem perder força, com 3 avaliações e acompanhamento semanal.</p>
+        <a href="leve50.html" class="srv-link">Conhecer o 50+ Leve →</a>
+      </div>
+      <div class="srv-card" onclick="location.href='forte50.html'">
+        <span class="srv-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5v11"/><path d="M17.5 6.5v11"/><path d="M3.5 9v6"/><path d="M20.5 9v6"/><path d="M6.5 12h11"/></svg></span>
+        <span class="srv-tag">Online · Mulheres 50+</span>
+        <h3>50+ Forte</h3>
+        <p>6 meses de musculação e aeróbico para ganhar músculo, força e firmeza depois dos 50, com 3 avaliações e acompanhamento semanal.</p>
+        <a href="forte50.html" class="srv-link">Conhecer o 50+ Forte →</a>
+      </div>
       <div class="srv-card" onclick="location.href='elo60.html'">
         <span class="srv-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 4.5a2.5 2.5 0 00-2.5 2.5 2.5 2.5 0 00-1.5 4.3A2.5 2.5 0 007 16a2.5 2.5 0 002.5 2.5z"/><path d="M14.5 4.5A2.5 2.5 0 0117 7a2.5 2.5 0 011.5 4.3A2.5 2.5 0 0117 16a2.5 2.5 0 01-2.5 2.5z"/><line x1="12" y1="4.5" x2="12" y2="19"/></svg></span>
         <span class="srv-tag">Online · 60+</span>
@@ -823,7 +840,7 @@
         <p>Programa de 30 dias para fazer em casa: treino curto e desafio para a memória, todos os dias. Primeiro mês por R$ 49,90.</p>
         <a href="elo60.html" class="srv-link">Conhecer o Elo 60+ →</a>
       </div>
-      <div class="srv-card" onclick="location.href='mente-ativa.html'" style="grid-column:1/-1;">
+      <div class="srv-card" onclick="location.href='mente-ativa.html'">
         <span class="srv-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></span>
         <span class="srv-tag">Online · 50+</span>
         <h3>Mente Ativa</h3>
@@ -928,7 +945,7 @@
     <img src="logo-wellington.png" alt="Wellington Brito" class="footer-logo-img">
     <div class="footer-links">
       <a href="./">Início</a>
-      <a href="longevus.html">Longevus</a>
+      <!-- Oculto (dez/2026): <a href="longevus.html">Longevus</a> -->
       <a href="blog/">Blog</a>
     </div>
   </div>
