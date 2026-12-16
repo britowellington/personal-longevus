@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>50+ Forte | Consultoria online de ganho de massa muscular para mulheres 50+ · Wellington Brito</title>
-<meta name="description" content="50+ Forte: consultoria online de 6 meses para mulheres 50+ que querem ganhar massa muscular, força e firmeza. 3 avaliações, acompanhamento semanal e garantia de resultado.">
+<meta name="description" content="50+ Forte: consultoria online de 6 ou 12 meses para mulheres 50+ que querem ganhar massa muscular, força e firmeza. Nutricionista, acompanhamento semanal e garantia de resultado.">
 <link rel="canonical" href="https://britowellington.github.io/personal-longevus/forte50.html">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Wellington Brito">
@@ -14,12 +14,12 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Personal Longevus · Wellington Brito">
 <meta property="og:title" content="50+ Forte | Mais músculo e força depois dos 50">
-<meta property="og:description" content="6 meses de musculação e aeróbico para ganhar massa muscular, com 3 avaliações e acompanhamento semanal.">
+<meta property="og:description" content="Musculação e aeróbico para ganhar massa muscular, com nutricionista e acompanhamento semanal.">
 <meta property="og:url" content="https://britowellington.github.io/personal-longevus/forte50.html">
 <meta property="og:image" content="https://britowellington.github.io/personal-longevus/wellington-foto.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="50+ Forte | Mais músculo e força depois dos 50">
-<meta name="twitter:description" content="Consultoria online de 6 meses para mulheres 50+ ganharem massa muscular, com garantia de resultado.">
+<meta name="twitter:description" content="Consultoria online de 6 ou 12 meses para mulheres 50+ ganharem massa muscular, com garantia de resultado.">
 <meta name="twitter:image" content="https://britowellington.github.io/personal-longevus/wellington-foto.jpg">
 
 <!-- ── META PIXEL ── o ID fica no arquivo pixel.js -->
@@ -36,7 +36,7 @@
     {
       "@type": "Product",
       "name": "50+ Forte",
-      "description": "Consultoria online de 6 meses para mulheres com 50 anos ou mais ganharem massa muscular e força: musculação e aeróbico, 3 avaliações (início, semana 12 e semana 24), 2 consultas online com nutricionista, check-in semanal e acompanhamento pelo app.",
+      "description": "Consultoria online de 6 ou 12 meses para mulheres com 50 anos ou mais ganharem massa muscular e força: musculação e aeróbico, avaliações a cada 12 semanas, consultas online com nutricionista, check-in semanal e acompanhamento pelo app.",
       "image": "https://britowellington.github.io/personal-longevus/wellington-foto.jpg",
       "brand": { "@type": "Brand", "name": "Longevus" },
       "category": "Consultoria online de ganho de massa muscular",
@@ -53,7 +53,7 @@
       "mainEntity": [
         { "@type": "Question", "name": "Nunca treinei. Consigo fazer o 50+ Forte?", "acceptedAnswer": { "@type": "Answer", "text": "Consegue. A avaliação mostra o seu ponto de partida e o treino começa no seu nível." } },
         { "@type": "Question", "name": "Vou ficar com corpo de fisiculturista?", "acceptedAnswer": { "@type": "Answer", "text": "Não. O objetivo é músculo firme e força para o dia a dia, no ritmo do corpo depois dos 50." } },
-        { "@type": "Question", "name": "O 50+ Forte inclui nutricionista?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. São 2 consultas online com o nutricionista parceiro, uma no início e outra na semana 12. O plano alimentar é dele. O Wellington acompanha o seu dia no app e ajusta o treino junto." } }
+        { "@type": "Question", "name": "O 50+ Forte inclui nutricionista?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. São 2 consultas online com o nutricionista parceiro no plano semestral e 3 no anual. O plano alimentar é dele. O Wellington acompanha o seu dia no app e ajusta o treino junto." } }
       ]
     }
   ]
@@ -129,6 +129,8 @@
   .stack { margin-top: 28px; background: var(--white); border: 1px solid var(--border); }
   .stack div { display: flex; justify-content: space-between; gap: 16px; padding: 15px 22px; border-bottom: 1px solid var(--warm); font-weight: 300; }
   .stack div span:last-child { color: var(--muted); white-space: nowrap; font-weight: 400; }
+  .stack div > span:only-child { color: inherit; white-space: normal; font-weight: 300; }
+  .stack div > span > .bonus:last-child { white-space: normal; }
   .stack .bonus { color: var(--rust); font-weight: 500; }
   .stack .total { background: var(--dark); color: var(--white); border: none; }
   .stack .total span:first-child { font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; }
@@ -152,6 +154,18 @@
   .price-de { font-size: 0.82rem; color: rgba(253,252,250,0.6); text-decoration: line-through; }
   .price-val { font-family: 'Cormorant Garamond', serif; font-size: 2.8rem; font-weight: 300; color: var(--rust-light); line-height: 1.1; }
   .price-sub { font-size: 0.82rem; color: rgba(253,252,250,0.65); margin-top: 6px; }
+  .opcs { border: 0; margin: 0 0 4px; padding: 0; min-width: 0; }
+  .opcs legend { color: var(--white); font-size: 0.92rem; font-weight: 500; margin-bottom: 10px; padding: 0; }
+  .opc { display: grid; grid-template-columns: 22px 1fr auto; gap: 0 12px; align-items: center; border: 1px solid rgba(253,252,250,0.24); padding: 16px 14px; margin-bottom: 10px; color: var(--white); cursor: pointer; transition: background .2s, border-color .2s; }
+  .opc input { appearance: none; -webkit-appearance: none; width: 20px; height: 20px; margin: 0; border-radius: 50%; border: 1.5px solid rgba(253,252,250,0.6); cursor: pointer; }
+  .opc input:checked { border-color: var(--rust-light); background: radial-gradient(var(--rust-light) 46%, transparent 50%); }
+  .opc:has(input:checked) { border-color: var(--rust-light); background: rgba(184,92,56,0.2); }
+  .opc:has(input:focus-visible) { outline: 2px solid var(--rust-light); outline-offset: 3px; }
+  .opc-n { font-weight: 500; line-height: 1.35; }
+  .opc-n small { display: block; font-size: 0.82rem; font-weight: 300; color: rgba(253,252,250,0.75); }
+  .opc-v { text-align: right; font-size: 1.65rem; font-weight: 500; line-height: 1.15; color: var(--rust-light); white-space: nowrap; }
+  .opc-v small { display: block; font-size: 0.8rem; font-weight: 300; color: rgba(253,252,250,0.75); }
+  .opc-t { grid-column: 2 / 4; margin-top: 10px; padding-top: 9px; border-top: 1px solid rgba(253,252,250,0.14); font-size: 0.82rem; font-weight: 300; line-height: 1.5; color: rgba(253,252,250,0.78); }
   .price-line { height: 1px; background: rgba(253,252,250,0.12); margin: 20px 0; }
   .price-list { list-style: none; display: flex; flex-direction: column; gap: 8px; margin-bottom: 22px; }
   .price-list li { display: flex; gap: 12px; font-size: 0.88rem; color: rgba(253,252,250,0.8); line-height: 1.5; }
@@ -238,8 +252,8 @@
 </section>
 
 <div class="strip">
-  <div>6 meses de acompanhamento</div>
-  <div>3 avaliações</div>
+  <div>6 ou 12 meses de acompanhamento</div>
+  <div>Avaliação a cada 12 semanas</div>
   <div>Musculação + aeróbico</div>
   <div>Garantia de resultado</div>
 </div>
@@ -271,13 +285,14 @@
 
 <section>
   <div class="container">
-    <span class="s-label reveal">Os 6 meses</span>
+    <span class="s-label reveal">O caminho</span>
     <h2 class="s-title reveal">Resultado que <em>fica</em>, não tiro curto</h2>
     <div class="fases reveal">
       <div class="fase"><small>Início</small><p><strong>Avaliação inicial:</strong> questionário de saúde, peso, medidas de braço, coxa e cintura e teste de força (cadeira extensora na academia, ou sentar e levantar em casa). Eu faço as medidas e o teste com você, por vídeo ou pessoalmente. Em seguida, a <strong>primeira consulta com o nutricionista</strong>, online.</p></div>
       <div class="fase"><small>Meses 1 e 2</small><p><strong>Base:</strong> técnica, hábito e as primeiras cargas subindo.</p></div>
       <div class="fase"><small>Meses 3 e 4</small><p><strong>Força:</strong> mais carga na musculação e mais volume no aeróbico. Reavaliação na semana 12 e <strong>segunda consulta com o nutricionista</strong>, para ajustar o plano alimentar aos novos números.</p></div>
-      <div class="fase"><small>Meses 5 e 6</small><p><strong>Consolidação:</strong> o músculo ganho vira rotina. Reavaliação final na semana 24.</p></div>
+      <div class="fase"><small>Meses 5 e 6</small><p><strong>Consolidação:</strong> o músculo ganho vira rotina. Reavaliação na semana 24.</p></div>
+      <div class="fase"><small>Meses 7 a 12</small><p><strong>No plano anual:</strong> um segundo ciclo de treino, com metas novas. Começa com a terceira consulta com o nutricionista e tem reavaliação nas semanas 36 e 48.</p></div>
     </div>
   </div>
 </section>
@@ -287,12 +302,11 @@
     <span class="s-label reveal">O que você recebe</span>
     <h2 class="s-title reveal">Tudo para chegar lá, <em>num lugar só</em></h2>
     <div class="stack reveal">
-      <div><span>3 avaliações comigo (início, semana 12 e semana 24), por vídeo ou presencial</span><span>R$ 450</span></div>
-      <div><span>6 meses de musculação e aeróbico periodizados, em casa ou na academia, com vídeo</span><span>R$ 1.200</span></div>
-      <div><span>Check-in semanal e suporte no WhatsApp</span><span>R$ 600</span></div>
-      <div><span>2 consultas online com nutricionista (início e semana 12)</span><span>Incluso</span></div>
-      <div><span><span class="bonus">Bônus</span> · Longevus 360: proteína, calorias por foto e água no app</span><span>R$ 299,40</span></div>
-      <div class="total"><span>Valor total</span><span>R$ 2.549,40</span></div>
+      <div><span>Avaliações comigo no início e a cada 12 semanas, por vídeo ou presencial</span></div>
+      <div><span>Musculação e aeróbico periodizados, em casa ou na academia, com vídeo</span></div>
+      <div><span>Consultas online com nutricionista: 2 no semestral, 3 no anual</span></div>
+      <div><span>Check-in semanal e suporte no WhatsApp</span></div>
+      <div><span><span class="bonus">Bônus</span> · Longevus 360: proteína, calorias por foto e água no app</span></div>
     </div>
   </div>
 </section>
@@ -324,21 +338,30 @@
 
 <section class="bg-cream" id="preco">
   <div class="price-card reveal">
-    <span class="price-label">Consultoria online · 6 meses</span>
+    <span class="price-label">Consultoria online</span>
     <div class="price-name">50+ Forte</div>
-    <div class="price-de">De R$ 2.549,40</div>
-    <div class="price-val">R$ 1.497</div>
-    <div class="price-sub">à vista no Pix sem juros, ou em até 10x no cartão</div>
+    <fieldset class="opcs">
+      <legend>Por quanto tempo?</legend>
+      <label class="opc"><input type="radio" name="plano" value="anual" checked>
+        <span class="opc-n">Anual<small>12 meses</small></span>
+        <span class="opc-v"><small>12x de</small>R$ 249</span>
+        <span class="opc-t">total de R$ 2.988 no cartão<br>ou R$ 2.490 à vista no Pix</span></label>
+      <label class="opc"><input type="radio" name="plano" value="semestral">
+        <span class="opc-n">Semestral<small>6 meses</small></span>
+        <span class="opc-v"><small>6x de</small>R$ 279</span>
+        <span class="opc-t">total de R$ 1.674 no cartão<br>ou R$ 1.497 à vista no Pix</span></label>
+    </fieldset>
     <div class="price-line"></div>
-    <ul class="price-list">
-      <li>3 avaliações e 6 meses de musculação e aeróbico</li>
-      <li>2 consultas online com nutricionista</li>
+    <ul class="price-list" id="listaPlano" aria-live="polite">
+      <li data-p="treino">12 meses de musculação e aeróbico</li>
+      <li data-p="aval">5 avaliações: início e a cada 12 semanas</li>
+      <li data-p="nutri">3 consultas online com nutricionista</li>
       <li>Check-in semanal e WhatsApp</li>
-      <li>Bônus: Longevus 360 por 6 meses</li>
+      <li data-p="bonus">Bônus: Longevus 360 por 12 meses</li>
       <li>Garantia de resultado</li>
     </ul>
     <a href="https://britowellington.github.io/app.longevus/leve50-venda.html?i=vi_forte50" class="btn-primary js-buy">Garantir minha vaga</a>
-    <p class="price-note">Pix à vista sem juros ou cartão em até 10x · pagamento seguro</p>
+    <p class="price-note">Pagamento seguro · 7 dias para desistir</p>
   </div>
 </section>
 
@@ -348,9 +371,9 @@
     <div class="faq reveal">
       <details><summary>Nunca treinei. Consigo fazer?</summary><div class="a">Consegue. A avaliação mostra o seu ponto de partida e o treino começa no seu nível.</div></details>
       <details><summary>Tenho dor no joelho ou nas costas.</summary><div class="a">Conte na avaliação. Os exercícios são escolhidos para respeitar as suas limitações. Se precisar, converse antes com o seu médico.</div></details>
-      <details><summary>Por que 6 meses?</summary><div class="a">Porque depois dos 50 o resultado que dura vem de construir músculo, e isso leva tempo. Na semana 12 você já compara, e na 24 consolida.</div></details>
+      <details><summary>Semestral ou anual, qual escolher?</summary><div class="a">No semestral, você constrói a base e compara o resultado nas semanas 12 e 24. No anual, faz um segundo ciclo para manter e avançar, com uma parcela menor.</div></details>
       <details><summary>Vou ficar com corpo de fisiculturista?</summary><div class="a">Não. O objetivo é músculo firme e força para o dia a dia, no ritmo do corpo depois dos 50.</div></details>
-      <details><summary>Quem cuida da alimentação?</summary><div class="a">O nutricionista parceiro, em 2 consultas online já inclusas: uma no início e outra na semana 12. O plano alimentar é dele. Eu acompanho o seu dia no app e ajusto o treino junto.</div></details>
+      <details><summary>Quem cuida da alimentação?</summary><div class="a">O nutricionista parceiro, em consultas online já inclusas: 2 no semestral e 3 no anual. O plano alimentar é dele. Eu acompanho o seu dia no app e ajusto o treino junto.</div></details>
       <details><summary>Já tenho nutricionista. E agora?</summary><div class="a">Pode continuar com o seu. Você envia o plano pelo app e eu acompanho do mesmo jeito. O valor do programa não muda.</div></details>
     </div>
     <div class="duvida reveal">
@@ -374,7 +397,7 @@
 </footer>
 
 <div class="sticky">
-  <a href="https://britowellington.github.io/app.longevus/leve50-venda.html?i=vi_forte50" class="js-buy">Garantir minha vaga · R$ 1.497</a>
+  <a href="https://britowellington.github.io/app.longevus/leve50-venda.html?i=vi_forte50" class="js-buy">Garantir minha vaga · <span id="barraPreco">12x de R$ 249</span></a>
 </div>
 
 <script>
@@ -398,6 +421,22 @@
     entries.forEach(function(e){ if (e.isIntersecting) e.target.classList.add('visible'); });
   }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
   document.querySelectorAll('.reveal').forEach(function(el){ obs.observe(el); });
+</script>
+<script>
+  // Anual ou semestral: troca os itens inclusos, os links de compra e a barra fixa
+  (function(){
+    var PLANOS = {
+      anual: { treino: '12 meses de musculação e aeróbico', aval: '5 avaliações: início e a cada 12 semanas', nutri: '3 consultas online com nutricionista', bonus: 'Bônus: Longevus 360 por 12 meses', barra: '12x de R$ 249' },
+      semestral: { treino: '6 meses de musculação e aeróbico', aval: '3 avaliações: início e a cada 12 semanas', nutri: '2 consultas online com nutricionista', bonus: 'Bônus: Longevus 360 por 6 meses', barra: '6x de R$ 279' }
+    };
+    function aplicar(k){
+      var p = PLANOS[k]; if (!p) return;
+      document.querySelectorAll('#listaPlano [data-p]').forEach(function(li){ li.textContent = p[li.getAttribute('data-p')]; });
+      document.querySelectorAll('a.js-buy').forEach(function(a){ var u = new URL(a.href); u.searchParams.set('plano', k); a.href = u.toString(); });
+      var b = document.getElementById('barraPreco'); if (b) b.textContent = p.barra;
+    }
+    document.querySelectorAll('input[name="plano"]').forEach(function(r){ r.addEventListener('change', function(){ aplicar(r.value); }); if (r.checked) aplicar(r.value); });
+  })();
 </script>
 </body>
 </html>
