@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pagamento da Consulta Longevus</title>
+<meta name="description" content="Pague a sua Consulta Longevus com Pix ou cartão de crédito.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1C1812">
+<meta property="og:title" content="Consulta Longevus · Pagamento">
+<meta property="og:description" content="Pix ou cartão de crédito. Depois é só escolher o dia da sua consulta com o Wellington Brito.">
+<meta property="og:image" content="https://britowellington.github.io/personal-longevus/wellington-foto.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=DM+Sans:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light;--cream:#F7F3EE;--white:#FDFCFA;--dark:#1C1812;--text:#2E2820;--muted:#5E5146;--rust:#A34E2D;--light:#F0B59D;--line:#DDD5C5}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{font:17px/1.5 'DM Sans',sans-serif;background:var(--cream);color:var(--text)}
+strong,b{font-weight:500}
+[hidden]{display:none!important}
+h1,h2{font-family:'Cormorant Garamond',serif;font-weight:500;line-height:1.08;color:var(--dark);text-wrap:balance}
+h1{font-size:40px}h2{font-size:30px}em{color:var(--rust)}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+.w{max-width:520px;margin:0 auto;background:var(--cream)}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:var(--white);border-bottom:1px solid var(--line)}
+header img{height:56px;display:block}
+main{padding:30px 20px 36px;display:grid;gap:22px}
+.resumo{background:var(--dark);color:#FDFCFA;padding:22px 20px;display:grid;gap:14px}
+.resumo h2{color:#FDFCFA}
+.resumo ul{list-style:none;display:grid;gap:8px;font-size:16px;color:#E4DCD0}
+.resumo li{padding-left:26px;position:relative}
+.resumo li::before{content:'';position:absolute;left:4px;top:4px;width:6px;height:11px;border:solid #E39A7C;border-width:0 2px 2px 0;transform:rotate(45deg)}
+fieldset{border:0;display:grid;gap:10px}
+legend{font-weight:500;font-size:19px;color:var(--dark);margin-bottom:12px}
+.op{display:grid;grid-template-columns:24px 1fr auto;gap:14px;align-items:center;min-height:76px;padding:14px 16px;background:var(--white);border:1.5px solid #CFC4B2;border-radius:2px;cursor:pointer}
+.op:has(:checked){border-color:var(--rust);background:#F3E1D7}
+.op:has(:focus-visible){outline:3px solid var(--rust);outline-offset:3px}
+.op input{appearance:none;width:22px;height:22px;border:2px solid var(--rust);border-radius:50%;outline:0;cursor:pointer}
+.op input:checked{border-width:7px}
+.op b{color:var(--dark);display:block}.op small{font-size:15px;color:var(--muted)}
+.op .v{font-size:21px;font-weight:500;color:var(--rust);white-space:nowrap;text-align:right}.op .v small{display:block;font-weight:400}
+.box{background:var(--white);border:1px solid var(--line);padding:24px 20px;display:grid;gap:16px}
+#qr{display:grid;place-items:center;background:#fff;padding:12px;min-height:224px}#qr img{display:block}
+.btn{font:inherit;font-weight:500;display:flex;align-items:center;justify-content:center;width:100%;min-height:58px;padding:12px 20px;border:1.5px solid var(--rust);border-radius:2px;background:var(--rust);color:#FDFCFA;text-align:center;text-decoration:none;cursor:pointer}
+.btn:hover{background:#873E22}
+.btn.sec{background:transparent;color:var(--rust)}.btn.sec:hover{background:#F3E1D7}
+.nota{font-size:16px;color:var(--muted)}
+#codigo{font:14px/1.45 ui-monospace,monospace;overflow-wrap:anywhere;user-select:all;background:var(--cream);padding:12px;color:var(--text)}
+.sete{border:1px solid var(--rust);padding:16px;font-size:16px}
+.c{text-align:center}main a:not(.btn),footer a{color:var(--rust)}
+footer{padding:22px 20px 32px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);text-align:center;display:grid;gap:6px}
+</style>
+</head>
+<body>
+<div class="w">
+<header><img src="logo-wellington.png" alt="Wellington Brito Personal Trainer"><img src="logo-longevus.png" alt="Longevus Envelhecimento Saudável"></header>
+<main>
+<h1>Falta pouco para a <em>sua consulta</em></h1>
+
+<section class="resumo">
+<h2>Consulta Longevus</h2>
+<ul><li>Avaliação completa de 90 minutos comigo</li><li>Resultado explicado no mesmo dia</li><li>Programa de treino individual no app</li><li>Ajuste do treino nos primeiros 15 dias</li></ul>
+</section>
+
+<fieldset>
+<legend>Como você prefere pagar?</legend>
+<label class="op"><input type="radio" name="forma" id="f-pix" value="pix" checked><span><b>Pix</b><small>à vista, sem juros</small></span><span class="v">R$ 397</span></label>
+<label class="op"><input type="radio" name="forma" id="f-cartao" value="cartao"><span><b>Cartão de crédito</b><small>parcelado, com juros da operadora</small></span></label>
+</fieldset>
+
+<section class="box" id="pix">
+<h2>Pague com Pix</h2>
+<p>Copie o código e cole no app do seu banco, em <b>Pix Copia e Cola</b>.</p>
+<button class="btn" type="button" id="copiar">Copiar código Pix</button>
+<p id="codigo" hidden></p>
+<p class="nota">Ou, em outra tela, aponte a câmera do app do banco para o QR Code:</p>
+<div id="qr" role="img" aria-label="QR Code do Pix de R$ 397,00"></div>
+<p class="nota">Antes de confirmar, confira o valor de <b>R$&nbsp;397,00</b> e o nome <b>Wellington Fabiano Brito</b>.</p>
+<a class="btn sec js-pago" data-forma="no Pix" target="_blank" rel="noopener" href="https://wa.me/5511977431011">Já paguei, quero escolher o dia</a>
+<p class="nota c">Abre o meu WhatsApp. Envie o comprovante por lá.</p>
+</section>
+
+<section class="box" id="cartao" hidden>
+<h2>Pague com cartão</h2>
+<p>Você escolhe as parcelas na página segura da InfinitePay e vê o valor total antes de confirmar.</p>
+<a class="btn" id="irCartao" target="_blank" rel="noopener" href="https://link.infinitepay.io/wellington-fabiano-brito/VC1D-QYuPe8opie-397,00">Pagar com cartão</a>
+<a class="btn sec js-pago" data-forma="no cartão" target="_blank" rel="noopener" href="https://wa.me/5511977431011">Já paguei, quero escolher o dia</a>
+<p class="nota c">Depois de pagar, volte aqui e me avise pelo WhatsApp.</p>
+</section>
+
+<p class="sete"><b>7 dias para desistir.</b> Se não for para você, devolvo tudo.</p>
+<p class="c">Ficou com dúvida? <a id="duvida" target="_blank" rel="noopener" href="https://wa.me/5511977431011">Fale comigo no WhatsApp</a></p>
+</main>
+<footer><p>Wellington Fabiano Brito · CREF 089836-G/SP</p><p>Avaliação física e funcional. Não substitui consulta médica.</p><p><a href="https://britowellington.github.io/app.longevus/privacidade.html">Privacidade e termos de uso</a></p></footer>
+</div>
+<script src="qrcode.min.js"></script>
+<script>
+(function(){
+  var VALOR=397, ZAP='https://wa.me/5511977431011?text=';
+  // Chave usada se o Longevus estiver fora do ar. A chave do painel (Meu Perfil) tem prioridade.
+  var pix={pix_key:'wbrito.personal@gmail.com',pix_merchant_name:'Wellington Brito',pix_merchant_city:'Sao Bernardo do Campo'};
+  var SUPA='https://jpduxfbigcdxmtcozqpp.supabase.co', KEY='sb_publishable_VZSgcxu5ps3eR9UAjuRr4Q_B65WTx_h', PROF='64f27a4b-4cba-450c-9e52-e799c3c0b8d8';
+  var $=function(i){return document.getElementById(i)}, codigo='';
+  function limpo(s,n){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^A-Za-z0-9 ]/g,'').trim().slice(0,n).trim()}
+  function t(id,v){return id+String(v.length).padStart(2,'0')+v}
+  function crc(p){var c=0xFFFF;for(var i=0;i<p.length;i++){c^=p.charCodeAt(i)<<8;for(var j=0;j<8;j++)c=c&0x8000?((c<<1)^0x1021)&0xFFFF:(c<<1)&0xFFFF}return c.toString(16).toUpperCase().padStart(4,'0')}
+  function montar(){
+    var s=t('00','01')+t('26',t('00','br.gov.bcb.pix')+t('01',pix.pix_key.trim()))+t('52','0000')+t('53','986')+t('54',VALOR.toFixed(2))+t('58','BR')+t('59',limpo(pix.pix_merchant_name,25)||'WELLINGTON BRITO')+t('60',limpo(pix.pix_merchant_city,15)||'BRASIL')+t('62',t('05','CONSULTA'))+'6304';
+    var novo=s+crc(s); if(novo===codigo)return; codigo=novo;
+    $('codigo').textContent=codigo; $('qr').innerHTML='';
+    if(window.QRCode)new QRCode($('qr'),{text:codigo,width:200,height:200,colorDark:'#1C1812',colorLight:'#ffffff'});
+    else $('codigo').hidden=false;
+  }
+  montar();
+  fetch(SUPA+'/rest/v1/rpc/get_professional_pix_config',{method:'POST',headers:{apikey:KEY,Authorization:'Bearer '+KEY,'Content-Type':'application/json'},body:JSON.stringify({prof_id:PROF})})
+    .then(function(r){return r.ok?r.json():null}).then(function(d){d=Array.isArray(d)?d[0]:d;if(d&&d.pix_key){pix=d;montar()}}).catch(function(){});
+
+  document.querySelectorAll('[name=forma]').forEach(function(r){r.addEventListener('change',function(){
+    $('pix').hidden=r.value!=='pix';$('cartao').hidden=r.value!=='cartao'})});
+  $('copiar').addEventListener('click',function(){
+    function mostrar(){$('codigo').hidden=false;$('copiar').textContent='Toque e segure no código abaixo para copiar'}
+    try{navigator.clipboard.writeText(codigo).then(function(){$('copiar').textContent='Código copiado';setTimeout(function(){$('copiar').textContent='Copiar código Pix'},3000)},mostrar)}catch(e){mostrar()}
+  });
+  document.querySelectorAll('.js-pago').forEach(function(a){a.href=ZAP+encodeURIComponent('Olá, Wellington! Paguei a minha Consulta Longevus '+a.dataset.forma+' e quero escolher o dia.')});
+  $('duvida').href=ZAP+encodeURIComponent('Olá, Wellington! Estou na página de pagamento da consulta e fiquei com uma dúvida.');
+})();
+</script>
+</body>
+</html>
